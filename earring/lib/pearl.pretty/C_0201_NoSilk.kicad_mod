@@ -8,7 +8,7 @@
 	(property "Reference" "REF**"
 		(at 0 -1.05 0)
 		(layer "F.Fab")
-		(uuid "0d3e7029-13a0-4890-8901-5e9c4ce4b23f")
+		(uuid "e9c17a70-9eca-49ce-945b-f0ffc966913a")
 		(effects
 			(font
 				(size 1 1)
@@ -20,7 +20,7 @@
 		(at 0 1.05 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "504e70c5-e4a4-49b1-a27b-8461f88172d4")
+		(uuid "852861c5-6a9a-4ced-87d2-669baefde15c")
 		(effects
 			(font
 				(size 1 1)
@@ -32,7 +32,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "01e91a61-07e6-4ec1-ba04-59833d98c152")
+		(uuid "efd0f06c-1687-4cd4-ab82-b4ee3f9b3d2b")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -44,7 +44,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "a5a7a9e5-7b99-470d-9786-34acec3f39df")
+		(uuid "957d7561-819e-4973-a547-bf0519b57ad4")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -62,7 +62,7 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "9f2b348d-0a30-4933-ba89-628975558ca2")
+		(uuid "ba90443c-a14e-4190-b951-f155239b96b5")
 	)
 	(fp_rect
 		(start -0.3 -0.15)
@@ -73,35 +73,35 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "5c2e770a-4aee-4958-827e-a750a5d0136a")
+		(uuid "1beab885-3c75-49f0-92c9-4779df51e483")
 	)
 	(pad "" smd roundrect
 		(at -0.345 0)
 		(size 0.318 0.36)
 		(layers "F.Paste")
 		(roundrect_rratio 0.25)
-		(uuid "20c0ee57-3dc8-4e74-bfb6-82ad8293824e")
+		(uuid "e8ae3244-acca-4726-9b5f-979f6d880f86")
 	)
 	(pad "" smd roundrect
 		(at 0.345 0)
 		(size 0.318 0.36)
 		(layers "F.Paste")
 		(roundrect_rratio 0.25)
-		(uuid "fd90a426-d604-4c80-b323-3fccd1d1a82f")
+		(uuid "d3c67e3f-d85d-4465-8c64-a8d664ba7d57")
 	)
 	(pad "1" smd roundrect
 		(at -0.32 0)
 		(size 0.46 0.4)
 		(layers "F.Cu" "F.Mask")
 		(roundrect_rratio 0.25)
-		(uuid "443b82a7-6b80-4134-be0a-0de84f5ffcb6")
+		(uuid "0c78e82a-2010-46b2-861a-a15c3bf32269")
 	)
 	(pad "2" smd roundrect
 		(at 0.32 0)
 		(size 0.46 0.4)
 		(layers "F.Cu" "F.Mask")
 		(roundrect_rratio 0.25)
-		(uuid "f5d5d632-2ddd-4648-93a4-8e27b238177c")
+		(uuid "ec45eda3-0f06-4241-b32f-0a7b7ce9e3cc")
 	)
 	(embedded_fonts no)
 	(model "${KIPRJMOD}/lib/3d/C_0201.step"

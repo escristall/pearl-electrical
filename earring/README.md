@@ -10,7 +10,7 @@ Schematic: [`review/schematic.pdf`](review/schematic.pdf). In the titanium: [fro
 
 ## Before ordering
 
-1. **Check the chip's land pattern.** The SE050's size, height and pitch are NXP's figures. Its **pad length, pad width and centre pad are placeholders** (0.40 × 0.20 mm and 1.5 × 1.5 mm): NXP gives them only in the SOT1969-1 drawing, which hasn't been checked yet. Check the pin 1 corner there too.
+1. **Tell the assembler the chip's pads are short.** Pad width, centre pad and stencil follow NXP's SOT1969-1 drawing, but NXP suggests pads that reach 0.4 mm past the chip and there's only room for 0.05 mm (top and bottom rows) or 0.125 mm (sides). NXP calls its pattern a guideline. Expect small solder fillets, so ask for an X-ray or electrical check.
 2. **Measure the printed top.** The board leaves 0.3 mm all round in the model. The print is ±0.2 mm and a routed board edge ±0.2 mm (±0.1 mm if ordered as high precision), so the gap could shrink to almost nothing. Measure the cavity (**7.40 mm wide, 5.79 mm tall** in the model) and the dot hole spacing (**2.00 mm** inner pair, **5.20 mm** outer pair, centre to centre).
 3. **Make a panel.** JLCPCB assembles boards this thin only in its Standard service, which needs at least 70 × 70 mm with rails and fiducials. Put breakaway tabs on the straight sides, not the dome, and sand them flush (ER-13).
 4. **Check the parts:** stock, LCSC numbers, the heights of the 1 µF capacitor and the diodes (0.33 mm assumed), and the diodes' 5 V standoff **(verify)**.
@@ -46,7 +46,7 @@ Finished holes are Ø0.70 mm. JLCPCB's tolerance is +0.13/−0.08 mm, so the sma
 
 ## How the chip is wired
 
-From Table 5 of NXP's [SE050 datasheet](https://www.nxp.com/docs/en/data-sheet/SE050-DATASHEET.pdf):
+From Table 5 of NXP's SE050 datasheet. The pin order round the chip was checked against the pin figure for the same package in NXP's [SE051 datasheet](https://www.nxp.com/docs/en/data-sheet/SE051.pdf), and the pads against [SOT1969-1](https://www.nxp.com/docs/en/package-information/SOT1969-1.pdf):
 
 | Pins | Connection | Datasheet |
 |---|---|---|
