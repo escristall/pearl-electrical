@@ -5,6 +5,8 @@ Circuit boards for **Pearl**, an earring that is a FIDO2 passkey. The mechanical
 | Board | What it is | Status |
 |---|---|---|
 | [`earring/`](earring/README.md) | The board inside the earring: an NXP SE050 secure element, four gold-rivet contacts | **Draft A**, fits C-r4a. Not ready to order: see its open items |
+| [`bridge/`](bridge/README.md) | The USB-C board that talks to the earring: STM32U5, switched earring supply | **Schematic draft A**, no layout yet |
+| [`nest/`](bridge/README.md#nest) | The plug-in board with the four pogo pins, under the printed clip | **Schematic draft A**, no layout yet |
 
 ![The earring board in C-r4a's titanium, seen from the back](earring/review/in-c-r4a.png)
 
@@ -14,6 +16,7 @@ The KiCad 9 files are the source. The scripts run KiCad's command line in its of
 
 ```
 tools/export.sh                          # all checks, then fab files to build/ and pictures to earring/review/
+tools/export_bridge.sh                   # the bridge and nest schematics: checks, PDFs, parts lists
 tools/kicad.sh kicad-cli version         # any one KiCad command
 python tools/fit_check.py ../pearl-mechanical build/earring/earring.step   # the board in the titanium model
 ```

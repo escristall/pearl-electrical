@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "pearl-bridge")(type "KiCad")(uri "${KIPRJMOD}/lib/pearl-bridge.kicad_sym")(options "")(descr "Pearl bridge symbols"))
+)
