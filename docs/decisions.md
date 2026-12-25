@@ -1,0 +1,12 @@
+# Decision log
+
+Add new entries at the bottom with the next free number. To reverse one, mark it **Superseded by E-xxx**.
+
+| ID | Date | Decision | Why | Status |
+|---|---|---|---|---|
+| E-001 | 2026-12-25 | **The first board fits C-r4a**, the titanium top you had made, with wire rivets through the board. | You asked for it. Rounds 5 and 6 in pearl-mechanical explore a smaller board with gold slugs under the chip; that would be a new layout. | Decided |
+| E-002 | 2026-12-25 | **Rivet signals (ER-02):** GND (−2.6, −1.65), VCC (−1.0, 0), SCL (1.0, 0), SDA (2.6, −1.65). | It routes without the signals or VCC crossing under the chip, and suits the jig, whose outer pins touch first (GND should). | Proposed; the jig design uses it |
+| E-003 | 2026-12-25 | **Deep Power-down isn't used.** VIN, VCC and ENA are tied together and VOUT is open. | The bridge switches the earring's supply, so the chip never idles on power. It needs no extra parts. The cost: power cycling is the only reset. | Proposed |
+| E-004 | 2026-12-25 | **0.6 mm board, two layers,** not the 0.5 mm the models assume. | JLCPCB offers 0.4 and 0.6 mm, not 0.5, and reviews anything thinner than 0.6 by hand. Board and parts come to 0.93 mm, inside the model's 1.0 mm. | Proposed |
+| E-005 | 2026-12-25 | **ESD diodes on SDA and SCL, none on VCC (ER-15).** | They fit beside the chip in 0201 size. The 1.1 µF on VCC absorbs a discharge there. | Proposed |
+| E-006 | 2026-12-25 | **The chip sits 0.05 mm higher** than ER-05's placeholder, at (0, −2.55), turned 90°. | It gives the pads 0.25 mm to the board's edge, and the rivet keep-out is still exactly 0.5 mm. The turn puts each used pin next to its rivet. | Proposed |

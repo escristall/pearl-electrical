@@ -1,0 +1,172 @@
+(footprint "Nexperia_DSN0603-2_NoSilk"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "SOD962-2 silicon, leadless ultra small package; 2 terminals; 0.4 mm pitch; 0.6 mm x 0.3 mm x 0.3 mm body (https://assets.nexperia.com/documents/package-information/SOD962-2.pdf https://www.nexperia.com/packages/SOD962-2.html)")
+	(tags "TVS protection diodes")
+	(property "Reference" "REF**"
+		(at 0 -0.95 0)
+		(layer "F.Fab")
+		(uuid "50e0e07f-3d03-49c7-8f61-2b51cbb55982")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Nexperia_DSN0603-2_0.6x0.3mm_P0.4mm"
+		(at 0 1.05 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "dd4ce69b-d471-45f5-adc4-e3b9a65132a6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9098b62c-3686-4ea1-bcbb-7d5b8fb804b3")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d2584c65-b867-461c-b6fc-7d97c92eeca7")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_circle
+		(center -0.208 0)
+		(end -0.208 -0.128)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Paste")
+		(uuid "8db05a67-73bd-41e2-a43a-46fdab03e6bf")
+	)
+	(fp_circle
+		(center 0.208 0)
+		(end 0.208 -0.128)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Paste")
+		(uuid "4188b95f-40f3-462e-814d-9f1450172afd")
+	)
+	(fp_rect
+		(start -0.45 0.3)
+		(end 0.45 -0.3)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "79ff262a-914a-40bc-b9fa-f70aa7b57bd0")
+	)
+	(fp_line
+		(start -0.3 -0.15)
+		(end 0.3 -0.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a0fb836e-cfde-44a5-949d-4ec730dbe022")
+	)
+	(fp_line
+		(start -0.3 0.15)
+		(end -0.3 -0.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "53d32e7e-5d9b-4534-8e3d-00711d81ec07")
+	)
+	(fp_line
+		(start 0.3 -0.15)
+		(end 0.3 0.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "77b35f0b-3918-4bd3-bbaf-af11093272d3")
+	)
+	(fp_line
+		(start 0.3 0.15)
+		(end -0.3 0.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "89edfcd8-e98b-47bf-8770-9d9a1a669f13")
+	)
+	(fp_rect
+		(start -0.3 -0.15)
+		(end -0.2 0.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "f5b68383-2334-4c1b-9639-c78bc6eb57bc")
+	)
+	(pad "1" smd rect
+		(at -0.2 0 90)
+		(size 0.28 0.2)
+		(layers "F.Cu" "F.Mask")
+		(solder_mask_margin 0.05)
+		(solder_paste_margin -0.05)
+		(clearance 0.05)
+		(uuid "e20540c3-9266-49cb-8f55-527e92b7d1a3")
+	)
+	(pad "2" smd rect
+		(at 0.2 0 90)
+		(size 0.28 0.2)
+		(layers "F.Cu" "F.Mask")
+		(solder_mask_margin 0.05)
+		(solder_paste_margin -0.05)
+		(clearance 0.05)
+		(uuid "1ae7e3c3-dac0-4c44-aa9d-82354d1ea77e")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/lib/3d/D_DSN0603.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

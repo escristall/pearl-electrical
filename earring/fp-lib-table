@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "pearl")(type "KiCad")(uri "${KIPRJMOD}/lib/pearl.pretty")(options "")(descr "Pearl project footprints"))
+)
