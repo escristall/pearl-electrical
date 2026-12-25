@@ -20,7 +20,7 @@ python tools/fit_check.py ../pearl-mechanical build/earring/earring.step   # the
 
 | Check | Covers |
 |---|---|
-| ERC, DRC | KiCad's electrical and design rules, set to JLCPCB's two-layer limits, and that board and schematic agree |
+| ERC, DRC (board and panel) | KiCad's electrical and design rules, set to JLCPCB's two-layer limits, and that board and schematic agree |
 | `tools/check_earring.py` | The mechanical requirements: outline, rivet positions, keep-outs, heights, and the ground pour's distance to the edge, which KiCad's DRC doesn't test |
 | `tools/fit_check.py` | Clearances in C-r4a's 3D model. Needs build123d 0.13 and a pearl-mechanical checkout with C-r4a |
 

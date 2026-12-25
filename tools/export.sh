@@ -21,3 +21,13 @@ kicad-cli pcb export step --force --subst-models --user-origin 100x100mm -o $out
 kicad-cli sch export pdf -o $rev/schematic.pdf $b.kicad_sch
 kicad-cli pcb render --side top --background opaque -w 1400 --height 1100 -o $rev/component-side.png $b.kicad_pcb
 kicad-cli pcb render --side bottom --background opaque -w 1400 --height 1100 -o $rev/contact-side.png $b.kicad_pcb
+
+# The ordering panel, and the three files JLCPCB takes: gerbers.zip, bom.csv, cpl.csv.
+p=build/panel
+python3 tools/make_panel.py 2>/dev/null
+kicad-cli pcb drc --severity-all --exit-code-violations -o $p/drc.rpt $p/panel.kicad_pcb
+rm -rf $p/gerbers $p/gerbers.zip; mkdir -p $p/gerbers
+kicad-cli pcb export gerbers --use-drill-file-origin -l F.Cu,B.Cu,F.Mask,B.Mask,F.Paste,F.SilkS,Edge.Cuts -o $p/gerbers/ $p/panel.kicad_pcb
+kicad-cli pcb export drill --drill-origin plot --excellon-separate-th -o $p/gerbers/ $p/panel.kicad_pcb
+python3 -c "import shutil; shutil.make_archive('$p/gerbers', 'zip', '$p/gerbers')"
+kicad-cli pcb render --side top --background opaque -w 1400 --height 1400 -o $rev/panel.png $p/panel.kicad_pcb

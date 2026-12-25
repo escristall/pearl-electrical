@@ -11,9 +11,11 @@ Schematic: [`review/schematic.pdf`](review/schematic.pdf). In the titanium: [fro
 ## Before ordering
 
 1. **Tell the assembler the chip's pads are short.** Pad width, centre pad and stencil follow NXP's SOT1969-1 drawing, but NXP suggests pads that reach 0.4 mm past the chip and there's only room for 0.05 mm (top and bottom rows) or 0.125 mm (sides). NXP calls its pattern a guideline. Expect small solder fillets, so ask for an X-ray or electrical check.
-2. **Measure the printed top.** The board leaves 0.3 mm all round in the model. The print is ±0.2 mm and a routed board edge ±0.2 mm (±0.1 mm if ordered as high precision), so the gap could shrink to almost nothing. Measure the cavity (**7.40 mm wide, 5.79 mm tall** in the model) and the dot hole spacing (**2.00 mm** inner pair, **5.20 mm** outer pair, centre to centre).
-3. **Make a panel.** JLCPCB assembles boards this thin only in its Standard service, which needs at least 70 × 70 mm with rails and fiducials. Put breakaway tabs on the straight sides, not the dome, and sand them flush (ER-13).
-4. **Check the parts:** stock, LCSC numbers, the heights of the 1 µF capacitor and the diodes (0.33 mm assumed), and the diodes' 5 V standoff **(verify)**.
+2. **Test the fit with bare boards.** The board leaves 0.3 mm all round in the model. The print is ±0.2 mm and a routed board edge ±0.2 mm (±0.1 mm as high precision), so the gap could shrink to almost nothing. Order bare panels first and try one in the printed top, with 0.6 mm wire through all four holes. Or measure the top: the cavity is **7.40 × 5.79 mm** in the model, the dot holes **2.00 mm** (inner pair) and **5.20 mm** (outer pair) apart.
+
+## Ordering
+
+`tools/export.sh` writes JLCPCB's three files to `build/panel/`: `gerbers.zip`, `bom.csv` and `cpl.csv`. The [panel](review/panel.png) is 70 × 70 mm with four boards, made by `tools/make_panel.py`. The same panel serves for bare and assembled orders. Each board hangs by one 5 mm tab on its flat bottom edge, close to the chip: **nip the tab with flush cutters, don't snap it**, then sand the edge flush.
 
 ## Contacts
 
@@ -38,10 +40,10 @@ Finished holes are Ø0.70 mm. JLCPCB's tolerance is +0.13/−0.08 mm, so the sma
 
 | Ref | Part | Note |
 |---|---|---|
-| U1 | SE050E2HQ1/Z01Z3Z | From the build plan |
-| C1 | 100 nF, 0201 | GRM033R61A104KE15D |
-| C2 | 1 µF, 0201 | GRM033R60J105MEA2D |
-| D1, D2 | PESD5V0C1BSF | 0.2 pF, ±20 kV (IEC 61000-4-2) |
+| U1 | SE050E2HQ1/Z01Z3Z | LCSC C5190917, from the build plan |
+| C1 | 100 nF, 0201 | GRM033R61A104KE15D, LCSC C76934 |
+| C2 | 1 µF, 0201 | GRM033R60J105MEA2D, LCSC C76930; height assumed 0.33 mm at most **(verify)** |
+| D1, D2 | PESD5V0C1BSF | LCSC C477955. 5 V standoff, 0.2 pF, ±20 kV (IEC 61000-4-2) |
 | J1–J4 | Ø0.6 mm 18k yellow gold wire | Soldered by hand after assembly |
 
 ## How the chip is wired
